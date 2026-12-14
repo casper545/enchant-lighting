@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "enchanthighlight",
+  "version": "${version}",
+  "name": "EnchantHighlight",
+  "description": "Config-driven mod: pick specific enchanted books, and their icon is tinted orange anywhere it is rendered on screen (inventory, chests, villager trades, etc).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.enchanthighlight.EnchantHighlightClient"]
+  },
+  "mixins": ["enchanthighlight.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
